@@ -1,8 +1,7 @@
 ---
-name: Minemose
+name: minemose
 description: Agent for cobol code analysis.
 argument-hint: The inputs this agent expects, e.g., "analysis of FEMPR3CD cobol program" or "can you generate the kg graph of this program, pls".
-# tools: ['vscode', 'execute', 'read', 'agent', 'edit', 'search', 'web', 'todo'] # specify the tools this agent can use. If not set, all enabled tools are allowed.
 ---
 
 <!-- Tip: Use /create-agent in chat to generate content with agent assistance -->
